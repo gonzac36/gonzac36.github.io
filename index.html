@@ -18,6 +18,7 @@
   <nav class="main-nav" id="mainNav">
     <a href="#servicios" data-es="Servicios" data-en="Services">Servicios</a>
     <a href="#experiencia" data-es="Experiencia" data-en="Experience">Experiencia</a>
+    <a href="#cotizacion" data-es="Cotización" data-en="Request a quote">Cotización</a>
     <a href="#contacto" data-es="Contacto" data-en="Contact">Contacto</a>
     <button class="language-toggle" id="languageToggle" type="button" aria-label="Cambiar idioma">EN</button>
   </nav>
@@ -99,6 +100,73 @@
     </div>
   </section>
 
+
+  <section class="quote-section section" id="cotizacion">
+    <div class="quote-layout">
+      <div class="quote-intro">
+        <p class="eyebrow" data-es="SOLICITUD DE COTIZACIÓN" data-en="QUOTE REQUEST">SOLICITUD DE COTIZACIÓN</p>
+        <h2 data-es="Cuéntame qué necesitas <span>resolver.</span>" data-en="Tell me what you need <span>to solve.</span>">Cuéntame qué necesitas <span>resolver.</span></h2>
+        <p data-es="Comparte algunos detalles de tu necesidad. Revisaré la información para responderte y, si corresponde, conversar sobre el alcance de una propuesta." data-en="Share a few details about your needs. I’ll review the information and get back to you to discuss the scope of a possible proposal.">Comparte algunos detalles de tu necesidad. Revisaré la información para responderte y, si corresponde, conversar sobre el alcance de una propuesta.</p>
+        <div class="quote-promise">
+          <span class="quote-check">✓</span>
+          <span data-es="La solicitud inicial sirve para entender el contexto y el servicio que necesitas." data-en="The initial request helps clarify your context and the service you need.">La solicitud inicial sirve para entender el contexto y el servicio que necesitas.</span>
+        </div>
+        <div class="quote-promise">
+          <span class="quote-check">✓</span>
+          <span data-es="No incluyas contraseñas, datos personales sensibles ni información confidencial de tu empresa." data-en="Do not include passwords, sensitive personal data or confidential company information.">No incluyas contraseñas, datos personales sensibles ni información confidencial de tu empresa.</span>
+        </div>
+      </div>
+
+      <div class="quote-card">
+        <form class="quote-form" action="https://formsubmit.co/carlosgonzalez68@proton.me" method="POST">
+          <input type="hidden" name="_subject" value="Nueva solicitud de cotización | Carlos González IT Consulting">
+          <input type="hidden" name="_template" value="table">
+          <input type="text" name="_honey" class="form-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+          <div class="form-grid">
+            <label class="form-field">
+              <span data-es="Nombre completo *" data-en="Full name *">Nombre completo *</span>
+              <input type="text" name="name" autocomplete="name" minlength="2" maxlength="100" required>
+            </label>
+            <label class="form-field">
+              <span data-es="Correo de trabajo *" data-en="Business email *">Correo de trabajo *</span>
+              <input type="email" name="email" autocomplete="email" maxlength="150" required>
+            </label>
+            <label class="form-field">
+              <span data-es="Empresa" data-en="Company">Empresa</span>
+              <input type="text" name="company" autocomplete="organization" maxlength="120">
+            </label>
+            <label class="form-field">
+              <span data-es="País" data-en="Country">País</span>
+              <input type="text" name="country" autocomplete="country-name" maxlength="80">
+            </label>
+            <label class="form-field form-full">
+              <span data-es="Servicio de interés *" data-en="Service of interest *">Servicio de interés *</span>
+              <select name="service" required>
+                <option value="" selected disabled data-es="Selecciona un servicio" data-en="Select a service">Selecciona un servicio</option>
+                <option value="SAP Consulting" data-es="SAP Consulting: MM / WM / inventarios / S/4HANA" data-en="SAP Consulting: MM / WM / inventory / S/4HANA">SAP Consulting: MM / WM / inventarios / S/4HANA</option>
+                <option value="IT Infrastructure" data-es="IT Infrastructure: Windows Server / redes / respaldos" data-en="IT Infrastructure: Windows Server / networks / backups">IT Infrastructure: Windows Server / redes / respaldos</option>
+                <option value="IT Management" data-es="IT Management: ITSM / ITIL 4 / Service Delivery / SLA" data-en="IT Management: ITSM / ITIL 4 / Service Delivery / SLAs">IT Management: ITSM / ITIL 4 / Service Delivery / SLA</option>
+                <option value="Other" data-es="Otro requerimiento tecnológico" data-en="Other technology requirement">Otro requerimiento tecnológico</option>
+              </select>
+            </label>
+            <label class="form-field form-full">
+              <span data-es="Describe brevemente tu necesidad *" data-en="Briefly describe your needs *">Describe brevemente tu necesidad *</span>
+              <textarea name="project_details" rows="5" minlength="20" maxlength="3000" required data-placeholder-es="Objetivo, situación actual, alcance aproximado y resultado esperado..." data-placeholder-en="Objective, current situation, approximate scope and expected outcome..."></textarea>
+            </label>
+          </div>
+
+          <div class="privacy-consent">
+            <input type="checkbox" id="privacyConsent" name="privacy_consent" value="Acepto el aviso de privacidad" required>
+            <label for="privacyConsent"><span data-es="He leído el" data-en="I have read the">He leído el</span> <a href="aviso-privacidad.html" target="_blank" rel="noopener noreferrer" data-es="aviso de privacidad" data-en="privacy notice">aviso de privacidad</a> <span data-es="y autorizo el uso de mis datos para responder esta solicitud." data-en="and agree to the use of my data to respond to this request.">y autorizo el uso de mis datos para responder esta solicitud.</span></label>
+          </div>
+          <button class="button button-primary form-submit" type="submit" data-es="Enviar solicitud" data-en="Send request">Enviar solicitud</button>
+          <p class="form-footnote" data-es="Al enviar, tus datos serán procesados por el servicio externo de formularios para entregarme tu solicitud por correo. No adjuntes documentos confidenciales." data-en="When you submit, your data will be processed by an external form service to deliver your request by email. Do not attach confidential documents.">Al enviar, tus datos serán procesados por el servicio externo de formularios para entregarme tu solicitud por correo. No adjuntes documentos confidenciales.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
   <section class="experience" id="experiencia">
     <div class="experience-inner">
       <div class="experience-title">
@@ -125,7 +193,8 @@
         <p data-es="Cuéntame sobre tu proyecto, necesidad de soporte o iniciativa de transformación. Podemos conversar sobre el alcance y los siguientes pasos." data-en="Tell me about your project, support needs or transformation initiative. We can discuss the scope and next steps.">Cuéntame sobre tu proyecto, necesidad de soporte o iniciativa de transformación. Podemos conversar sobre el alcance y los siguientes pasos.</p>
       </div>
       <div class="contact-actions">
-        <a class="button button-primary" href="mailto:carlosgonzalez68@proton.me?subject=Consulta%20de%20servicios%20de%20consultor%C3%ADa">carlosgonzalez68@proton.me</a>
+        <a class="button button-primary" href="#cotizacion" data-es="Solicitar cotización" data-en="Request a quote">Solicitar cotización</a>
+        <a class="email-link" href="mailto:carlosgonzalez68@proton.me?subject=Consulta%20de%20servicios%20de%20consultor%C3%ADa">carlosgonzalez68@proton.me</a>
         <a class="linkedin-link" href="https://www.linkedin.com/in/carlos-arturo-gonzalez-padilla-b02902391/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
         <span class="contact-note" data-es="El enlace abre un nuevo mensaje de correo. Para publicar, verifica que tu perfil de LinkedIn siga siendo el correcto." data-en="This link opens a new email message. Before publishing, verify that your LinkedIn profile URL is still correct.">El enlace abre un nuevo mensaje de correo. Para publicar, verifica que tu perfil de LinkedIn siga siendo el correcto.</span>
       </div>

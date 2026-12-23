@@ -1,36 +1,43 @@
 # Carlos González IT Consulting
 
-Sitio web estático bilingüe (español e inglés), preparado para publicarse con GitHub Pages.
+Sitio web estático bilingüe (español/inglés) con tres líneas de servicio y formulario para solicitar cotizaciones.
 
 ## Archivos
 
-- `index.html`: contenido y estructura del sitio.
-- `styles.css`: diseño visual adaptable a computadoras y móviles.
+- `index.html`: página principal y formulario de cotización.
+- `styles.css`: diseño adaptable a computadora y celular.
 - `script.js`: selector de idioma y menú móvil.
+- `aviso-privacidad.html`: borrador de aviso de privacidad; requiere completar y revisar antes de activar el formulario.
+- `INSTRUCCIONES_FORMULARIO.md`: activación del formulario FormSubmit.
 
-## Publicación en GitHub Pages
+## Importante sobre el alojamiento
 
-Tu usuario de GitHub es `gonzac36`. Para que la dirección sea `https://gonzac36.github.io`, el repositorio debe llamarse exactamente `gonzac36.github.io`.
+Tu repositorio puede permanecer en GitHub como fuente de código. Sin embargo, GitHub indica que GitHub Pages no está destinado ni permitido como hosting gratuito para ejecutar un negocio en línea. Como el sitio promociona consultoría y recibe solicitudes comerciales, recomiendo desplegar la versión pública en Cloudflare Pages y mantener GitHub como repositorio.
 
-1. Abre `https://github.com/gonzac36/gonzac36.github.io`.
-2. Selecciona **Add file > Upload files**.
-3. Extrae este ZIP en tu computadora y arrastra los archivos `index.html`, `styles.css`, `script.js` y `README.md` a GitHub.
-4. Escribe un mensaje, por ejemplo `Publicar sitio web inicial`, y selecciona **Commit changes**.
-5. Abre **Settings > Pages**.
-6. En **Build and deployment**, selecciona **Deploy from a branch**, rama `main` y carpeta `/ (root)`. Guarda los cambios.
-7. Cuando GitHub termine la publicación, abre `https://gonzac36.github.io`.
+## Publicar en Cloudflare Pages desde GitHub
 
-## Datos de contacto incluidos
+1. Inicia sesión o crea una cuenta gratuita en Cloudflare: <https://dash.cloudflare.com/>.
+2. Abre **Workers & Pages** y elige crear una aplicación.
+3. Selecciona **Pages** y **Import an existing Git repository**.
+4. Conecta GitHub y selecciona `gonzac36/gonzac36.github.io`.
+5. En la configuración de compilación selecciona la rama `main`.
+6. Como el sitio es HTML/CSS/JavaScript sin compilación, usa `exit 0` como build command y `.` como build output directory (la carpeta raíz donde está `index.html`).
+7. Inicia el despliegue. Cloudflare asignará una dirección gratuita bajo `pages.dev`.
+8. En futuras actualizaciones, al subir cambios al repositorio conectado, Cloudflare volverá a desplegar el sitio.
 
-- Correo: `carlosgonzalez68@proton.me`
+Guía oficial: <https://developers.cloudflare.com/pages/framework-guides/deploy-anything/>
+
+## Activar el formulario
+
+Lee `INSTRUCCIONES_FORMULARIO.md`. El formulario usa FormSubmit y apunta a `carlosgonzalez68@proton.me`. En el primer envío FormSubmit manda un correo para verificar el destino; debes abrirlo y confirmar. Hasta entonces no consideres el formulario habilitado.
+
+## Aviso de privacidad: acción obligatoria antes de producción
+
+Abre `aviso-privacidad.html` y reemplaza el campo marcado `[COMPLETAR...]` por el domicilio que corresponda al responsable. Revisa que la identidad, finalidades, proveedor externo, transferencias y mecanismos ARCO reflejen tu operación real. Este archivo es una plantilla de trabajo, no asesoría legal. No publiques el formulario recabando datos si el aviso permanece incompleto.
+
+## Datos integrados
+
+- Correo de contacto: `carlosgonzalez68@proton.me`
 - LinkedIn: `https://www.linkedin.com/in/carlos-arturo-gonzalez-padilla-b02902391/`
 
-Verifica que el enlace de LinkedIn y el correo sean los que deseas publicar.
-
-## Notas importantes antes de anunciar el sitio
-
-- El contacto por correo abre el programa de correo del visitante mediante un enlace `mailto:`. No es un formulario con almacenamiento ni una bandeja de mensajes propia.
-- El sitio no crea una cuenta de correo con el dominio `github.io`; ese subdominio se utiliza para alojar la página.
-- No se incluyó un botón de WhatsApp porque todavía no se ha proporcionado un número comercial.
-- Las cifras de resultados profesionales son las que se habían compartido previamente. Valida el alcance, periodo y metodología antes de usarlas en propuestas o publicidad.
-- El sitio no incluye todavía archivos de CV descargables. Se pueden agregar cuando se incorporen las versiones finales en PDF.
+Verifica que el perfil de LinkedIn sea el correcto antes de anunciar la página. No se añadió WhatsApp porque todavía no hay un número comercial confirmado.
